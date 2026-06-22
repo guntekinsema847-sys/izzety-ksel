@@ -1,0 +1,21 @@
+{
+  "name": "izzet-yuksel-ortaokulu",
+  "version": "1.0.0",
+  "description": "Şehit Öğretmen İzzet Yüksel Ortaokulu Web Sitesi",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "okul",
+    "ortaokul",
+    "İstanbul",
+    "Çekmeköy"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
